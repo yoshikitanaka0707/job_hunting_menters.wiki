@@ -1,1 +1,1 @@
-Welcome to the job_hunting_menters wiki!
+プロダクトマネージャーっぽいことするから助けてね。
